@@ -8,9 +8,9 @@ An entry for [Make the Judge Laugh in One Line](https://make.fun/c/u-email-baru-
 
 ## The line
 
-> I asked the barista for something strong, so she handed me her resignation letter.
+> I finally cleaned out my inbox and found an email from 2019 that just said 'per my last email' — from me, to me.
 
-82 characters. One setup, one break, and the laugh lands on the last two words.
+One inbox clean-out, one dreaded corporate phrase, and the punchline is that I sent it to myself.
 
 ## How it works
 

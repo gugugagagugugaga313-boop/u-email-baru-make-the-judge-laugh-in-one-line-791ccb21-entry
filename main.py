@@ -5,7 +5,7 @@ with no trailing newline so the file holds exactly the line itself.
 """
 import os
 
-LINE = "I asked the barista for something strong, so she handed me her resignation letter."
+LINE = "I finally cleaned out my inbox and found an email from 2019 that just said 'per my last email' — from me, to me."
 
 
 def main():
